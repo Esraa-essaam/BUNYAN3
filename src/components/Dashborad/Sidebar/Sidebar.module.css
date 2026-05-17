@@ -1,0 +1,17 @@
+aside{
+        background-color: var(--main-color);
+    color: var(--whit-color);
+}
+
+.navItem{
+        padding: 1rem;
+        cursor: pointer;
+        transition: background 1s;
+        text-decoration: none;
+        color: var(--whit-color);
+}
+
+.navItem:hover {
+    background-color: rgba(255, 255, 255, 0.1);
+
+}
